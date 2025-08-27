@@ -1,0 +1,25 @@
+https://www.youtube.com/watch?v=xjgCkEfUIwE
+https://www.udemy.com/course-dashboard-redirect/?course_id=3273106
+ 
+
+for the project setup, need to install all node modules.
+download nodejs from https://nodejs.org/en
+after installing nodejs, need to install the various packages/modules 
+create a new foder and then init npm using command: 
+==>npm init -y     : to create package.json
+
+install Modules/dependencies
+==> npm install express cors nodemon pg body-parser
+
+Once dependencies / packages are installed,
+edit the package.json for the following:
+scripts": {
+    "start": "nodemon index.js" // index.js need to be created or any other but this will be the starting point
+  },
+
+Restof the setup can be tried out in VSCode.
+
+Install postman to test out the different calls like "POST", "PUT", "DELETE" or "GET"
+
+start the npm server using npm start
+and access the service on localhost:<port number>
